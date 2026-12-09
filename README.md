@@ -18,3 +18,4 @@ Indicadores históricos têm período e limitações descritos. As qualificaçõ
 ## Licença
 
 GNU GPL v3, conforme LICENSE existente. A licença de software não implica cessão de direitos sobre fotografias, marcas ou documentos de terceiros.
+Portfólio profissional de Evandro Jaconi — 2026.
