@@ -342,3 +342,6 @@
  .cert-card-v8 .credential-partner{padding-left:12px}
 }
 @media print{.lab-mobile-toggle,.lab-mobile-nav-extra,.lab-banner,.site-header,.lab-page-controls,.scrolltop{display:none!important}}
+
+/* Override explícito dos grids de tablet: sem concorrência de especificidade. */
+@media(max-width:650px){.lab-page .method-grid,.lab-page .case-story,.lab-page .two,.lab-page .career-grid,.lab-page .case-index,.lab-page .editorial,.lab-page .field-gallery,.lab-page .media-grid,.lab-page .link-grid,.lab-page .f-4,.lab-page .lab-grid{grid-template-columns:minmax(0,1fr);gap:12px}.lab-page .cert-grid{grid-template-columns:minmax(0,1fr)}.lab-page .territory-image{width:100%;height:auto}.lab-page .about-copy,.lab-page .profile-panel,.lab-page .section-intro,.lab-page .lab-intro>div{min-width:0}.lab-page .recruiter-link{width:100%}.lab-page .lab-kpis.case-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
