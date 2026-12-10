@@ -1,5 +1,5 @@
 /* Atmosfera — visual experimental; conteúdo e funcionalidades preservados. */
-:root[data-theme=dark]{--ink:#f3f4f3;--muted:#c5cdd2;--soft:#9cabb4;--bg:#0a151e;--bg2:#101f2a;--panel:#14242f;--border:#34444e;--accent:#e8b96e;--sage:#d5b77d;--gold:#e8b96e;--action:#286a91;--action-hover:#347da6;--shadow:0 16px 36px #02080d45;color-scheme:dark}
+:root[data-theme=dark]{--ink:#f3f4f3;--muted:#c5cdd2;--soft:#9cabb4;--bg:#050709;--bg2:#0a1018;--panel:#10151b;--border:#293139;--accent:#e8b96e;--sage:#d5b77d;--gold:#e8b96e;--action:#286a91;--action-hover:#347da6;--shadow:0 16px 36px #02080d45;color-scheme:dark}
 :root[data-theme=light]{--gold:#846027;--action:#245e87;--action-hover:#164d75}
 .atmosfera{background:var(--bg);min-height:100vh}
 .atmosfera-preview{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#07121b;color:#d9c297;font-size:11px;letter-spacing:.08em;padding:7px max(24px,calc((100% - 1160px)/2));border-bottom:1px solid #34444e}
@@ -22,7 +22,7 @@
 .atmosfera .profile-portrait img{border:2px solid var(--gold)}
 .atmosfera .profile-panel{border-top:2px solid var(--gold)}
 .atmosfera .about-me{isolation:isolate;overflow:hidden;padding-top:68px}
-.atmosfera .about-me::before{content:"";position:absolute;z-index:-2;inset:0 0 auto;height:min(450px,32vw);min-height:260px;background:url('portfolio-paisagem.webp') center 44%/cover no-repeat}
+.atmosfera .about-me::before{content:"";position:absolute;z-index:-2;inset:0 0 auto;height:min(450px,32vw);min-height:260px;background:url('paisagem-artificial-v2.webp') center 44%/cover no-repeat}
 .atmosfera .about-me::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#07131de8 0%,#08151fba 49%,#0a151e45 100%),linear-gradient(180deg,transparent 0%,var(--bg) 440px,var(--bg) 100%)}
 .atmosfera .about-grid{position:relative;align-items:start}
 .atmosfera .about-copy{max-width:740px}
@@ -34,7 +34,7 @@
 .atmosfera .lab-home-links .card{min-height:190px;border-top:2px solid color-mix(in srgb,var(--gold) 45%,var(--border))}
 .atmosfera .lab-home-links .card:hover{border-top-color:var(--gold)}
 .atmosfera .atmosfera-footer{position:relative;isolation:isolate;overflow:hidden;min-height:140px}
-.atmosfera .atmosfera-footer::before{position:absolute;content:"";inset:0;z-index:-2;background:url('portfolio-paisagem.webp') center 78%/cover no-repeat}
+.atmosfera .atmosfera-footer::before{position:absolute;content:"";inset:0;z-index:-2;background:url('paisagem-artificial-v2.webp') center 78%/cover no-repeat}
 .atmosfera .atmosfera-footer::after{position:absolute;content:"";inset:0;z-index:-1;background:linear-gradient(180deg,var(--bg) 0%,#07131d99 55%,#07131dc9 100%)}
 .atmosfera .atmosfera-footer .footrow{color:#eef2f4}
 .atmosfera .atmosfera-footer .mono,.atmosfera .atmosfera-footer small{color:#c9d3d9!important}
@@ -52,3 +52,6 @@
 @media(max-width:900px){.atmosfera .about-me::before{height:350px;background-position:65% center}.atmosfera .about-me::after{background:linear-gradient(90deg,#07131de8,#0a151e70),linear-gradient(180deg,transparent,var(--bg) 340px,var(--bg))}.atmosfera .about-me{padding-top:44px}}
 @media(max-width:650px){.atmosfera-preview{padding:6px 16px;letter-spacing:.025em;font-size:10px}.atmosfera .atmosfera-mark{width:31px;flex-basis:31px}.atmosfera .atmosfera-mark svg{width:28px}.atmosfera .brand .small{letter-spacing:.06em}.atmosfera .section.about-me{padding-top:30px}.atmosfera .about-me::before{height:280px;background-position:72% center}.atmosfera .about-me::after{background:linear-gradient(90deg,#07131def,#0a151e9c),linear-gradient(180deg,transparent,var(--bg) 280px)}.atmosfera .about-copy h2{font-size:clamp(27px,7.7vw,36px)}.atmosfera .lab-home-links .card{min-height:0}.atmosfera .atmosfera-footer{min-height:150px}.atmosfera .atmosfera-footer::before{background-position:70% center}.atmosfera .atmosfera-footer .footrow{display:flex;flex-direction:column;align-items:flex-start}.atmosfera .about-grid{gap:24px}}
 @media print{.atmosfera-preview{display:none}.atmosfera .about-me::before,.atmosfera .about-me::after,.atmosfera .atmosfera-footer::before,.atmosfera .atmosfera-footer::after{display:none}}
+
+/* Atmosfera V2 — acabamento escuro e identidade pessoal */
+.atmosfera .brand{gap:0}.atmosfera .brand>span{letter-spacing:.015em}.atmosfera .credential-logos,.atmosfera .cert-card-v8 .credential-logos{background:#111418!important;border:1px solid #343b43!important;padding:12px 16px;gap:22px;min-height:58px}.atmosfera .credential-issuer{background:transparent!important;align-items:center}.atmosfera .credential-partner{border-color:#454c54;padding-left:20px}.atmosfera .credential-logos img[alt="UniBH"],.atmosfera .credential-logos img[alt="Grupo Bandeirantes"]{filter:grayscale(1) invert(1);mix-blend-mode:screen}.atmosfera .credential-logos img[alt="Microsoft"]{filter:none;mix-blend-mode:normal}.atmosfera .credential-logos span{color:#f2f2f2}.atmosfera .about-me::after{background:linear-gradient(90deg,#050709e8 0%,#050709aa 50%,#05070935 100%),linear-gradient(180deg,transparent 0%,var(--bg) 450px,var(--bg) 100%)}.atmosfera .atmosfera-footer::after{background:linear-gradient(180deg,var(--bg),#050709bb 60%,#050709c9)}@media(max-width:650px){.atmosfera .credential-logos{gap:15px!important;padding:10px 12px!important}.atmosfera .credential-partner{padding-left:12px}.atmosfera .about-me::after{background:linear-gradient(90deg,#050709eb,#05070980),linear-gradient(180deg,transparent,var(--bg) 280px)}}:root[data-theme=light] .atmosfera .about-me::after{background:linear-gradient(90deg,#f3f3f1ed,#f3f3f155),linear-gradient(180deg,transparent,var(--bg) 440px)}
