@@ -6,12 +6,12 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#151915">
   <title>Aresta Climb | Croquis de escalada e Diário de Rocha</title>
-  <meta name="description" content="Explore croquis de escalada em rocha, prepare a ida com mapas offline e conheça as histórias de quem escala.">
+  <meta name="description" content="Consulte croquis, acessos e informações de vias. Baixe o croqui antes de ir à rocha e ajude a manter atualizadas as informações dos picos que você conhece.">
   <link rel="icon" href="./assets/logo_app.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./aresta.css?v=20261212">
+  <link rel="stylesheet" href="./aresta.css?v=20261212-2">
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -34,11 +34,12 @@
     <section class="abertura" aria-labelledby="titulo">
       <img class="abertura-imagem" src="../pedra-grande-original.webp" alt="" fetchpriority="high">
       <div class="limite abertura-conteudo">
+        <p class="abertura-rotulo">Croquis de escalada em rocha</p>
         <h1 id="titulo">Menos incerteza.<br>Mais parede.</h1>
-        <p>Encontre picos, consulte vias e baixe o croqui antes de sair. Na rocha, leve as informações no celular, mesmo sem sinal.</p>
+        <p class="abertura-descricao">Consulte setores, vias e informações de acesso. Antes de sair, baixe o croqui no app para usar na rocha, mesmo sem sinal.</p>
         <div class="acoes">
           <a class="botao botao-destaque" href="https://arestaclimb.com/croquis">Explorar croquis <span aria-hidden="true">↗</span></a>
-          <a class="botao botao-contorno" href="#aplicativo">Como funciona <span aria-hidden="true">↓</span></a>
+          <a class="link-contribuir" href="#contribuir">Já cuida de um pico? <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <span class="limite abertura-local">Pedra Grande · Minas Gerais</span>
@@ -89,24 +90,31 @@
 
     <section id="contribuir" class="contribuir secao" aria-labelledby="titulo-contribuir">
       <div class="limite">
-        <h2 id="titulo-contribuir">Conhece o pico? Ajude a manter o croqui vivo.</h2>
+        <div class="cabecalho-secao">
+          <div>
+            <h2 id="titulo-contribuir">O croqui começa com quem conhece o pico.</h2>
+            <p>Uma correção de acesso, uma via nova ou a indicação de quem cuida do lugar já ajudam.</p>
+          </div>
+        </div>
         <div class="contribuir-grid">
-          <article>
-            <h3>Indique um pico</h3>
-            <p>Conte onde fica, como você conhece o local e quem já documentou a escalada por lá.</p>
-            <a class="link-seta" href="mailto:contato@arestaclimb.com?subject=Indica%C3%A7%C3%A3o%20de%20pico">Enviar indicação <span aria-hidden="true">↗</span></a>
-          </article>
-          <article>
-            <h3>Crie ou corrija um croqui</h3>
-            <p>Use o Aresta Editor para organizar as fotos, traçar as vias e registrar as informações e os créditos.</p>
+          <article id="manter-croqui">
+            <h3>Eu cuido dos croquis de um pico</h3>
+            <p>Conte qual pico você acompanha e o que precisa entrar ou mudar. Se já existe um croqui, indique onde encontrá-lo e quem assina o material.</p>
+            <a class="link-seta" href="mailto:contato@arestaclimb.com?subject=%5BAresta%5D%20Quero%20atualizar%20o%20croqui%20de%20um%20pico&amp;body=Pico%20e%20cidade%3A%0AO%20que%20precisa%20ser%20criado%20ou%20atualizado%3F%0AOnde%20o%20croqui%20pode%20ser%20consultado%20hoje%2C%20se%20houver%3F%0AQuem%20deve%20receber%20os%20cr%C3%A9ditos%3F">Conversar sobre meu croqui <span aria-hidden="true">↗</span></a>
             <a class="link-seta" href="https://arestaclimb.com/editor">Conhecer o Editor <span aria-hidden="true">↗</span></a>
           </article>
+          <article id="indicar-pico">
+            <h3>Conheço um pico ou quem cuida dele</h3>
+            <p>Diga o nome do pico, a cidade e com quem podemos conversar. Um canal público do grupo local já serve.</p>
+            <a class="link-seta" href="mailto:contato@arestaclimb.com?subject=%5BAresta%5D%20Indica%C3%A7%C3%A3o%20de%20respons%C3%A1vel%20por%20um%20pico&amp;body=Pico%20e%20cidade%3A%0AQuem%20mant%C3%A9m%20os%20croquis%20ou%20pode%20orientar%20sobre%20o%20acesso%3F%0ACanal%20p%C3%BAblico%20do%20grupo%20ou%20do%20respons%C3%A1vel%2C%20se%20houver%3A">Fazer uma indicação <span aria-hidden="true">↗</span></a>
+          </article>
           <article>
-            <h3>Troque com a comunidade</h3>
-            <p>Compartilhe informações de campo e converse com quem conhece os picos.</p>
+            <h3>Quero trocar com a comunidade</h3>
+            <p>Compartilhe o que encontrou no campo e converse com quem escala na região.</p>
             <a class="link-seta" href="https://arestaclimb.com/comunidade">Entrar na comunidade <span aria-hidden="true">↗</span></a>
           </article>
         </div>
+        <p class="nota-contato">Os links de contato abrem um e-mail com as perguntas prontas. Se preferir, escreva para <a href="mailto:contato@arestaclimb.com">contato@arestaclimb.com</a>.</p>
       </div>
     </section>
   </main>
