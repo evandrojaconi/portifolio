@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+:root{--bg:#f5f1e9;--paper:#fffdf8;--paper2:#ece7de;--ink:#171816;--muted:#697069;--line:rgba(23,24,22,.12);--accent:#df553f;--accent2:#b53e29;--sage:#90a989;--dark:#101311;--max:1320px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}img{display:block;max-width:100%}
+.lab-site{min-height:100vh;display:flex;flex-direction:column}
+.lab-blog-nav{padding:18px max(24px,calc((100% - var(--max))/2));min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:26px;background:var(--paper);border-bottom:1px solid var(--line)}
+.lab-blog-nav .brandlink{font:800 20px Epilogue;letter-spacing:-.06em}.lab-blog-nav .links{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}.lab-blog-nav a{font:700 12px Inter}.lab-blog-nav a:hover{color:var(--accent2)}
+.lab-blog-layout{width:min(var(--max),calc(100% - 48px));margin:0 auto;padding:90px 0 115px;flex:1}
+.lab-blog-hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:end;gap:50px;margin-bottom:70px}
+.lab-kicker{display:block;font:700 11px Epilogue;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2)}
+.lab-blog-hero h1{font:800 clamp(58px,8vw,112px)/.94 Epilogue;letter-spacing:-.07em;margin:16px 0 0}.lab-blog-hero h1 em{color:var(--accent);font-style:normal}
+.lab-blog-hero p{max-width:500px;color:var(--muted);font-size:18px;line-height:1.7}
+.lab-blog-tools{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;margin:0 0 30px}
+.lab-blog-tools input{min-width:min(100%,320px);flex:1;border:1px solid var(--line);padding:15px 17px;border-radius:14px;background:var(--paper);color:var(--ink)}
+.lab-blog-filters{display:flex;gap:6px;flex-wrap:wrap}.lab-blog-filters button{border-radius:999px;padding:11px 15px;background:var(--paper);border:1px solid var(--line);cursor:pointer;color:var(--ink);font-weight:700;font-size:12px}
+.lab-blog-filters button[aria-pressed=true]{background:var(--dark);color:#fff}
+.lab-article-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lab-article-card{display:flex;flex-direction:column;min-width:0;background:var(--paper);color:var(--ink);border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.lab-article-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(14,18,15,.1)}
+.lab-article-photo{height:220px;position:relative;background:var(--paper2)}.lab-article-photo img{width:100%;height:100%;object-fit:cover}
+.lab-article-no{position:absolute;top:14px;left:14px;padding:8px 11px;border-radius:999px;background:var(--accent);color:white;font-size:11px;font-weight:700}
+.lab-article-copy{padding:28px;display:flex;flex:1;flex-direction:column}.lab-article-tag{font:700 10px Epilogue;letter-spacing:.07em;color:var(--accent2)}
+.lab-article-copy h3{font:800 clamp(22px,2.2vw,31px)/1.19 Epilogue;letter-spacing:-.04em;margin:23px 0 14px}.lab-article-copy p{color:var(--muted);font-size:14px;line-height:1.75}
+.lab-readmore{margin-top:auto;padding:22px 0 0;color:var(--accent2);font-size:13px;font-weight:700;background:transparent;border:0;cursor:pointer;text-align:left}
+.lab-blog-note,.lab-no-results{color:var(--muted);font-size:12px;line-height:1.7;margin:34px 0}
+.lab-article-card[hidden],.lab-no-results[hidden]{display:none!important}
+.lab-article-layout{width:min(880px,calc(100% - 48px));margin:0 auto;padding:84px 0 115px;flex:1}
+.lab-article-layout .back{font:700 12px Epilogue;color:var(--accent2)}
+.lab-article-layout h1{font:800 clamp(41px,6vw,74px)/1.06 Epilogue;letter-spacing:-.055em;margin:24px 0}
+.lab-article-layout .lead{max-width:780px;color:var(--muted);font-size:clamp(18px,2vw,23px);line-height:1.7}
+.lab-article-cover{width:100%;height:clamp(270px,45vw,480px);object-fit:cover;border-radius:24px;margin:45px 0 65px}
+.lab-article-body{max-width:740px}.lab-article-body h2{font:800 clamp(25px,3vw,38px)/1.2 Epilogue;letter-spacing:-.04em;margin:48px 0 16px}.lab-article-body p{color:#565e56;font-size:17px;line-height:1.9}
+.lab-article-footer{border-top:1px solid var(--line);padding-top:24px;margin-top:35px;color:var(--muted);font-size:13px;line-height:1.7}
+.lab-blog-footer{background:#0b0e0c;color:#c3c6c2;padding:35px max(24px,calc((100% - var(--max))/2));display:flex;justify-content:space-between;gap:20px;font-size:12px}
+.lab-blog-footer a{color:#f0917e}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:960px){.lab-article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-blog-hero{grid-template-columns:1fr;gap:8px}}
+@media(max-width:670px){.lab-blog-layout,.lab-article-layout{padding-top:58px}.lab-article-grid{grid-template-columns:1fr}.lab-blog-nav{padding:20px 18px;flex-wrap:wrap}.lab-blog-nav .links{gap:12px}.lab-blog-hero h1{font-size:clamp(55px,12vw,80px)}.lab-blog-footer{display:grid}.lab-blog-tools input{min-width:100%}}
+@media(prefers-reduced-motion:reduce){.lab-article-card{transition:none}}
+
+/* Identidade do blog alinhada à marca oficial presente no cabeçalho premium. */
+.lab-blog-nav .lab-brand-lockup,.lab-blog-footer .lab-footer-brand{display:inline-flex;align-items:center;gap:11px;flex:none;text-decoration:none}
+.lab-blog-nav .lab-brand-lockup{min-height:48px}
+.lab-brand-mark{width:45px;height:45px;flex:none;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#df553f,#ca4733);box-shadow:0 9px 22px rgba(223,85,63,.18)}
+.lab-brand-mark img{display:block;width:32px;height:23px;object-fit:contain}
+.lab-blog-nav .lab-brand-name{font:800 16px/1 Epilogue,sans-serif;letter-spacing:-.035em;white-space:nowrap;color:#171816}
+.lab-blog-nav .lab-brand-lockup:hover .lab-brand-name{color:#b53e29}
+.lab-blog-footer .lab-footer-brand{color:#f5f1e9}
+.lab-blog-footer .lab-brand-mark{width:36px;height:36px;border-radius:10px;box-shadow:none}
+.lab-blog-footer .lab-brand-mark img{width:27px;height:20px}
+.lab-blog-footer .lab-footer-brand strong{font:800 13px/1.1 Epilogue,sans-serif;letter-spacing:.01em}
+@media(max-width:670px){
+ .lab-blog-nav .lab-brand-lockup{min-height:44px}
+ .lab-blog-nav .lab-brand-mark{width:40px;height:40px;border-radius:11px}
+ .lab-blog-nav .lab-brand-mark img{width:29px;height:21px}
+ .lab-blog-nav .lab-brand-name{font-size:14px}
+ .lab-blog-nav .links{gap:10px}
+}
+
+/* Edição inaugural: Gruta da Lapinha — narrativa e leitura de reportagem. */
+.lab-article-card--featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:370px;background:#fffaf0;border-color:rgba(181,62,41,.35)}
+.lab-article-card--featured .lab-article-photo{height:100%;min-height:350px;background:#dfd7c7;display:grid;place-items:center;padding:28px}
+.lab-article-card--featured .lab-article-photo img{object-fit:contain;mix-blend-mode:multiply;border:1px solid rgba(21,21,21,.16);background:#fff;width:100%;height:100%;max-height:360px}
+.lab-article-card--featured .lab-article-no{background:#b53e29;color:white}
+.lab-article-card--featured .lab-article-copy{padding:clamp(26px,4vw,58px);justify-content:center}
+.lab-article-card--featured .lab-article-copy h3{font-size:clamp(29px,3.7vw,52px);line-height:1.08;margin:23px 0}
+.lab-article-card--featured .lab-article-copy p{font-size:16px;line-height:1.7}
+.lab-article-card--featured .lab-readmore{margin-top:18px}
+.lab-story-byline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:700 11px/1.5 Inter,sans-serif;color:#695f55;letter-spacing:.035em;margin:25px 0 24px}
+.lab-story-byline span:first-child{color:#b53e29;background:#f2ded4;border-radius:30px;padding:7px 12px}
+.lab-story-byline span:not(:first-child)::before,.lab-story-byline time::before{content:"·";display:inline-block;margin-right:12px}
+.lab-article-layout .lab-article-cover-figure{margin:50px 0 70px;max-width:100%}
+.lab-article-layout .lab-article-cover-figure .lab-article-cover{width:100%;height:auto;max-height:550px;object-fit:contain;display:block;background:#fff;padding:clamp(8px,2vw,28px);margin:0;border:1px solid rgba(21,21,21,.14);border-radius:20px}
+.lab-article-layout .lab-article-cover-figure figcaption{font:400 12px/1.65 Inter,sans-serif;color:#72685f;margin:14px 4px 0}
+.lab-article-body{max-width:800px}
+.lab-article-body>p:first-child::first-letter{font:800 72px/.82 Epilogue,sans-serif;color:#b53e29;float:left;margin:9px 9px 0 0}
+.lab-history-timeline{margin:50px 0 65px;padding:30px 34px;background:#171b18;color:#f6eee3;border-radius:25px}
+.lab-history-timeline .lab-kicker{color:#edab93}
+.lab-history-timeline ol{list-style:none;margin:24px 0 0;padding:0;border-left:1px solid rgba(255,255,255,.2)}
+.lab-history-timeline li{position:relative;display:grid;grid-template-columns:110px 1fr;gap:25px;padding:12px 0 16px 25px}
+.lab-history-timeline li::before{content:"";position:absolute;top:19px;left:-5px;border-radius:50%;width:9px;height:9px;background:#e56c50}
+.lab-history-timeline li strong{font:800 12px/1.55 Epilogue,sans-serif;color:#f59b79}
+.lab-history-timeline li span{font:400 14px/1.65 Inter,sans-serif;color:#ebe0d6}
+.lab-history-callout{border-left:4px solid #df553f;background:#ece5db;padding:26px 32px;margin:40px 0;border-radius:0 18px 18px 0}
+.lab-history-callout h3{font:800 19px/1.3 Epilogue,sans-serif;margin:0 0 10px;color:#3c332d}
+.lab-history-callout p{font:400 15px/1.8 Inter,sans-serif;color:#4e453f;margin:0}
+.lab-history-figure{margin:45px 0 58px;border:1px solid rgba(21,21,21,.13);border-radius:22px;background:white;padding:20px}
+.lab-history-figure img{display:block;width:100%;height:auto;max-height:490px;object-fit:contain}
+.lab-history-figure figcaption{font:400 12px/1.7 Inter,sans-serif;color:#6b635a;margin:14px 0 0}
+.lab-partner-story{margin:65px 0;padding:clamp(27px,4vw,45px);background:linear-gradient(130deg,#f3e6d8,#e6d9c7);border:1px solid rgba(181,62,41,.3);border-radius:27px}
+.lab-partner-story .lab-kicker{color:#b53e29}
+.lab-article-body .lab-partner-story h2{font:800 clamp(27px,3.7vw,41px)/1.13 Epilogue,sans-serif;margin:20px 0;letter-spacing:-.05em;color:#32261f}
+.lab-article-body .lab-partner-story p{color:#53483d;font:400 16px/1.8 Inter,sans-serif;margin:0}
+.lab-partner-story>a{display:inline-flex;align-items:center;gap:23px;margin-top:24px;color:#a02f1f;font:800 13px Inter,sans-serif;border-bottom:1px solid currentColor;padding:9px 0}
+.lab-partner-story>a:hover{color:#df553f}
+.lab-story-sources{margin:60px 0 35px;padding:35px;border-top:1px solid rgba(21,21,21,.18);border-bottom:1px solid rgba(21,21,21,.18)}
+.lab-article-body .lab-story-sources h2{font:800 25px Epilogue,sans-serif;margin:0 0 17px;letter-spacing:-.035em}
+.lab-story-sources ol{padding-left:21px;margin:0}
+.lab-story-sources li{font:400 12px/1.8 Inter,sans-serif;color:#625a52;margin:10px 0}
+.lab-story-sources a{color:#99402d;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.lab-story-sources a:hover{color:#df553f}
+@media(max-width:900px){.lab-article-card--featured{grid-template-columns:1fr;min-height:0}.lab-article-card--featured .lab-article-photo{height:270px;min-height:0}.lab-article-card--featured .lab-article-copy{padding:30px}.lab-history-timeline li{grid-template-columns:90px 1fr;gap:15px}}
+@media(max-width:540px){.lab-history-timeline{padding:24px 20px}.lab-history-timeline li{display:block;padding:12px 0 18px 20px}.lab-history-timeline li strong{display:block;margin-bottom:7px}.lab-history-callout,.lab-story-sources{padding:22px}.lab-article-card--featured .lab-article-photo{height:230px;padding:15px}.lab-story-byline{gap:7px}.lab-story-byline time::before,.lab-story-byline span:not(:first-child)::before{margin-right:7px}}
+
+/* Marca INPI original em todo o Diário de Rocha (não repetir palavra escrita). */
+.lab-blog-nav .lab-brand-lockup{min-height:55px;gap:0}
+.lab-brand-inpi{position:relative;display:block;width:90px;height:56px;overflow:hidden;border-radius:10px;background:#fff;flex:none}
+.lab-brand-inpi img{position:absolute;display:block;width:111px;height:111px;max-width:none;left:-10px;top:-26.5px;object-fit:fill}
+.lab-blog-footer .lab-footer-brand{gap:0}
+.lab-blog-footer .lab-brand-inpi{width:73px;height:46px;border-radius:9px}
+.lab-blog-footer .lab-brand-inpi img{width:93px;height:93px;left:-10px;top:-22.5px}
+@media(max-width:670px){
+  .lab-blog-nav .lab-brand-lockup{min-height:48px}
+  .lab-blog-nav .lab-brand-inpi{width:79px;height:50px}
+  .lab-blog-nav .lab-brand-inpi img{width:100px;height:100px;left:-10px;top:-24px}
+}
+
+/* Marca Aresta: mesma montanha branca e lettering lateral em todo o Diário de Rocha. */
+.lab-blog-nav{min-height:60px;padding-block:9px}
+.lab-blog-nav .lab-brand-lockup{display:inline-flex;align-items:center;gap:8px;min-height:38px}
+.lab-brand-symbol{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:9px;background:#df553f}
+.lab-brand-symbol img{display:block;width:29px;height:19px;max-width:100%;object-fit:contain}
+.lab-blog-nav .lab-brand-name{
+  color:#171816;font:800 13px/1 Epilogue,sans-serif;
+  letter-spacing:-.035em;white-space:nowrap
+}
+.lab-blog-nav .links{gap:16px}
+.lab-blog-nav .links a{font-size:11px}
+.lab-blog-footer .lab-footer-brand{display:inline-flex;align-items:center;gap:8px}
+.lab-blog-footer .lab-brand-symbol{width:30px;height:30px;border-radius:8px}
+.lab-blog-footer .lab-brand-symbol img{width:26px;height:17px}
+.lab-blog-footer .lab-footer-brand strong{
+  font:800 12px/1 Epilogue,sans-serif;letter-spacing:-.02em;
+  white-space:nowrap;color:#fff
+}
+@media(max-width:670px){
+ .lab-blog-nav{min-height:56px;padding-block:7px}
+ .lab-blog-nav .lab-brand-lockup{gap:6px}
+ .lab-blog-nav .lab-brand-name{font-size:12px}
+ .lab-blog-nav .lab-brand-symbol{width:31px;height:31px;border-radius:8px}
+ .lab-blog-nav .lab-brand-symbol img{width:26px;height:18px}
+ .lab-blog-nav .links{gap:9px}
+ .lab-blog-nav .links a{font-size:10px}
+}
